@@ -1,0 +1,40 @@
+Great question 👍 — many people coming from Linux want to know the **Windows CMD equivalents** for common commands. Here’s a handy comparison table:
+
+---
+
+## 📊 Linux vs Windows CMD Equivalents
+
+| **Linux Command** | **Purpose** | **Windows CMD Equivalent** |
+|-------------------|-------------|-----------------------------|
+| `ls`              | List files in directory | `dir` |
+| `pwd`             | Print working directory | `cd` (without arguments) |
+| `cd /path`        | Change directory | `cd \path` |
+| `cp file1 file2`  | Copy files | `copy file1 file2` |
+| `mv file1 file2`  | Move/rename files | `move file1 file2` |
+| `rm file`         | Remove file | `del file` |
+| `rm -r dir`       | Remove directory recursively | `rmdir /S dir` |
+| `cat file`        | Show file contents | `type file` |
+| `touch file`      | Create empty file | `type nul > file` |
+| `echo "text"`     | Print text | `echo text` |
+| `man command`     | Show manual/help | `command /?` |
+| `clear`           | Clear terminal | `cls` |
+| `ifconfig` / `ip a` | Show network info | `ipconfig` |
+| `ping host`       | Ping a host | `ping host` |
+| `wget URL`        | Download file | `curl URL -o file` (Windows 10+ with curl) |
+| `uname -a`        | System info | `systeminfo` |
+| `ps`              | Show running processes | `tasklist` |
+| `kill PID`        | Kill process | `taskkill /PID <pid>` |
+| `df -h`           | Disk usage | `wmic logicaldisk get size,freespace,caption` |
+| `top`             | Live process monitor | `taskmgr` (Task Manager GUI) |
+| `whoami`          | Current user | `whoami` (same in Windows) |
+
+---
+
+## ⚡ Notes
+- Windows CMD is more limited compared to Linux shells. For advanced scripting, **PowerShell** is closer to Linux in flexibility.
+- Many modern Windows builds include **Unix-like tools** (e.g., `curl`, `tar`) by default.
+- For a full Linux-like environment, you can use **WSL (Windows Subsystem for Linux)**.
+
+---
+
+👉 Would you like me to also give you the **PowerShell equivalents** (which are often more powerful and closer to Linux commands), so you have a complete cross-reference?
